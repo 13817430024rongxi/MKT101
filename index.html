@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pudong Shangri-La Presentation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@300;400;700&display=swap');
+      
+      body {
+        font-family: 'Lato', sans-serif;
+      }
+      h1, h2, h3, .font-serif {
+        font-family: 'Cinzel', serif;
+      }
+
+      /* Custom Scrollbar for navigation */
+      .custom-scrollbar::-webkit-scrollbar {
+        width: 6px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-track {
+        background: #0f172a; 
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb {
+        background: #334155; 
+        border-radius: 3px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+        background: #475569; 
+      }
+
+      @media print {
+        @page {
+          size: landscape;
+          margin: 0;
+        }
+        
+        * {
+          -webkit-print-color-adjust: exact !important;
+          print-color-adjust: exact !important;
+          color-adjust: exact !important;
+        }
+
+        body {
+          margin: 0;
+          padding: 0;
+          background-color: #0f172a !important; /* Force dark background */
+        }
+
+        .no-print {
+          display: none !important;
+        }
+
+        .print-page-break {
+          break-after: always;
+          page-break-after: always;
+          height: 100vh;
+          width: 100vw;
+          overflow: hidden; /* Ensure content doesn't spill into next page */
+          position: relative;
+        }
+
+        /* Scale down padding and text for print to fit content better */
+        .p-16 { padding: 3rem !important; }
+        .p-12 { padding: 2.5rem !important; }
+        .text-6xl { font-size: 3rem !important; }
+        .text-5xl { font-size: 2.5rem !important; }
+        .text-4xl { font-size: 2rem !important; }
+        .gap-6 { gap: 1rem !important; }
+        
+        /* Ensure images cover correctly */
+        img {
+          object-fit: cover !important;
+        }
+        
+        /* Hide scrollbars in print */
+        ::-webkit-scrollbar {
+          display: none;
+        }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
